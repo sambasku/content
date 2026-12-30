@@ -70,7 +70,7 @@ Subjudul = nilai key yang sama + `Subtitle`.
 |---|---|---|
 | Letak dan subjudul | Eksplorasi > Permainan > Merangkai, "Rangkai huruf hex, temukan kata Sambas" | ARB `merangkaiListSubtitle`, `permainan_list_page.dart` |
 | Papan | 6 x 6 hex pointy-top, baris ganjil bergeser setengah sel ke kanan; tetangga = 6 sisi | `mobile/lib/features/merangkai/domain/hex_grid.dart` (`hexCenter`, `hexNeighbors`) |
-| Warna sorotan | tarik = garis kuning `#F59E0B`, rantai = primary tema, flash hijau = valid, flash merah = destructive (bukan kata, sudah ketemu, jalur tidak valid); papan ikut tema | `merangkai_hex_board.dart`, ARB `merangkaiHowToHighlight*` |
+| Warna sorotan | tarik = garis kuning `#F5C435`, rantai = primary tema, flash hijau = valid, flash merah = destructive (bukan kata, sudah ketemu, jalur tidak valid); papan ikut tema | `merangkai_hex_board.dart`, ARB `merangkaiHowToHighlight*` |
 | Timer Tantangan | tampil sebagai `{detik}s` (mis. "90s"), bukan "1:30"; progres "{found} / {target} kata" | `merangkai_play_page.dart`, ARB `merangkaiProgressChallenge` |
 | Teks hasil | "Tantangan berhasil!", "Waktu habis", tombol "Main lagi" dan "Pilih mode"; toast combo "+{n} detik bonus combo" | ARB `merangkaiWinTitle`, `merangkaiLoseTitle`, `merangkaiPlayAgainCta`, `merangkaiBackToModesCta`, `merangkaiToastCombo` |
 | Kamus | hanya lema dataset Sambas (kata Indonesia umum seperti "ara", "batu" tidak ada); contoh lema `published` yang aman untuk papan: aku, kote, bace, kitak, makan | `kamus-sambas-pdf/dataset/database.sqlite` tabel `words` |

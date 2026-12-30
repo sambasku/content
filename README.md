@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="sambasku-v2.svg" alt="SambasKu" width="160" />
+</p>
+
 # SambasKu Content Video
 
 Repo produksi video promo **SambasKu**, Rumah Digital Bahasa dan Budaya Sambas.
